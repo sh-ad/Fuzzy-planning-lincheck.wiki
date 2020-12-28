@@ -2,7 +2,7 @@
 1. [Реферат - обзор предметной области](https://github.com/sh-ad/Fuzzy-planning-lincheck/wiki/%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82---%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8)
 2. [Описание предполагаемого способа решения](https://github.com/sh-ad/Fuzzy-planning-lincheck/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D0%BE%D0%BB%D0%B0%D0%B3%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B0-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F)
 3. [Отчёт о НИР](https://github.com/sh-ad/Fuzzy-planning-lincheck/blob/main/5304_%D0%A8%D0%B0%D1%85%D0%BE%D0%B2.pdf)
-4. Доклад о постановке задачи
+4. [Доклад о постановке задачи](https://github.com/sh-ad/Fuzzy-planning-lincheck/blob/main/5304_%D0%A8%D0%B0%D1%85%D0%BE%D0%B2_%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4.pdf)
 
 ### Проблема
 Текущие проверки линеаризуемости алгоритмов, например с помощью [lincheck](https://github.com/Kotlin/kotlinx-lincheck), заключаются в случайном многопоточном исполнении кода и сравнении результатов со всеми возможными последовательными исполнениями тех же операций. В ходе проверки даже самых простых студенческих lock-free алгоритмов выявилась полезность следующих функций:
